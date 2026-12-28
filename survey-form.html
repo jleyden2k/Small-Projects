@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Survey Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1 id="title">Survey Form</h1>
+  <p id="description">Enter details here please!</p>
+  <form id="survey-form">
+    <label id="name-label" for="name">Name: <input required id="name" type="text" placeholder="Enter your name here..."></label>
+    <label id="email-label" for="email">Email: <input required id="email" type="email" placeholder="Enter your email here..."></label>
+    <label id="number-label" for="number">Number: <input id="number" type="number" min="0" max="9" placeholder="Enter a number here..."></label>
+    <select id="dropdown">
+      <option></option>
+      <option></option>
+    </select>
+    <input name="choice" type="radio" value="1">
+    <input name="choice" type="radio" value="2">
+    <input type="checkbox" value="1">
+    <input type="checkbox" value="2">
+    <input type="checkbox" value="3">
+    <textarea></textarea>
+    <input id="submit" type="submit">
+  </form>
+</body>
+</html>

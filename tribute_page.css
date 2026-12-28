@@ -1,0 +1,11 @@
+#image {
+  max-width: 100%;
+  height: auto;
+  justify-content: center;
+  margin: auto;
+}
+
+img {
+  text-align: center;
+  display: block;
+}

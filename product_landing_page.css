@@ -1,0 +1,14 @@
+#nav-bar {
+  position: fixed;
+  top: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  * {
+    scroll-behavior: smooth;
+  }
+}
+
+.img {
+  display: flex;
+}
